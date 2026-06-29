@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Jack_/OneDrive/Documents/GitHub/Order_book_project/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++23 -o CMakeFiles\\ORDER_BOOK_PROJECT.dir\\src\\main.cpp.obj -c C:\\Users\\Jack_\\OneDrive\\Documents\\GitHub\\Order_book_project\\src\\main.cpp",
+  "file": "C:/Users/Jack_/OneDrive/Documents/GitHub/Order_book_project/src/main.cpp",
+  "output": "C:/Users/Jack_/OneDrive/Documents/GitHub/Order_book_project/build/CMakeFiles/ORDER_BOOK_PROJECT.dir/src/main.cpp.obj"
+}
+]
